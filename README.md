@@ -32,15 +32,15 @@ Higher Secondary Certificate (HSC)
 - Genetics and Genome Engineering
 - Neural Engineering
 
-## Technical Skills & Tools
+## 🛠️ Technical Skills & Tools
 
 | Category | Technologies |
 |---|---|
-| Programming | C, C++, MATLAB, PYTHON, R |
-| Engineering Simulation | ANSYS, COMSOL|
-| CAD & Design | SolidWorks, Blender |
-| Electronics & Prototyping | Arduino |
-| Technical Documentation | LaTeX, MS Word, MS EXCEL |
+| **Programming** | <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/> <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/MATLAB-FF8000?style=for-the-badge&logo=mathworks&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/> |
+| **Engineering Simulation** | <img src="https://img.shields.io/badge/ANSYS-FFB71B?style=for-the-badge&logoColor=black"/> <img src="https://img.shields.io/badge/COMSOL-006699?style=for-the-badge&logoColor=white"/> |
+| **CAD & Design** | <img src="https://img.shields.io/badge/SolidWorks-E32026?style=for-the-badge&logo=dassaultsystemes&logoColor=white"/> <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white"/> |
+| **Electronics & Prototyping** | <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/> |
+| **Technical Documentation** | <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white"/> <img src="https://img.shields.io/badge/MS_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white"/> <img src="https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/> |
 
 ## Selected Projects & Work
 
