@@ -36,9 +36,9 @@ Higher Secondary Certificate (HSC)
 |---|---|
 | Programming | C, C++, MATLAB, PYTHON, R |
 | Engineering Simulation | ANSYS, COMSOL|
-| CAD & Design | SolidWorks, BLENDER |
+| CAD & Design | SolidWorks, Blender |
 | Electronics & Prototyping | Arduino |
-| Technical Documentation | LaTeX, MS WORD, EXCEL |
+| Technical Documentation | LaTeX, MS Word, MS EXCEL |
 
 ## Selected Projects & Work
 
