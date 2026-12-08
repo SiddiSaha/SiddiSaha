@@ -26,16 +26,19 @@ Higher Secondary Certificate (HSC)
 - Computational Modelling and Simulation
 - Soft Robotics and Assistive Technologies
 - Engineering Design and Problem Solving
+- Tissue Engineering
+- Genetics and Genome Engineering
+- Neural Engineering
 
 ## Technical Skills & Tools
 
 | Category | Technologies |
 |---|---|
-| Programming | C, C++, MATLAB |
-| Engineering Simulation | ANSYS |
-| CAD & Design | SolidWorks |
+| Programming | C, C++, MATLAB, PYTHON, R |
+| Engineering Simulation | ANSYS, COMSOL|
+| CAD & Design | SolidWorks, BLENDER |
 | Electronics & Prototyping | Arduino |
-| Technical Documentation | LaTeX |
+| Technical Documentation | LaTeX, MS WORD, EXCEL |
 
 ## Selected Projects & Work
 
