@@ -1,3 +1,5 @@
+![Siddhartho Saha](profile-banner.png)
+
 # Siddhartho Saha
 
 ### Biomedical Engineering Undergraduate | BUET
